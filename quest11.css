@@ -1,0 +1,16 @@
+.div {
+    background-color: rgb(15, 0, 82);
+}
+
+.container {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+ 
+.body {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    
+}
